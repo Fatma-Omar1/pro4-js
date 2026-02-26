@@ -1,0 +1,140 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ a{
+    text-decoration: none;
+    color: inherit;
+}
+li {
+    list-style: none;
+}
+.mbtn {
+    padding: 8px 30px;
+}
+.mbtn ,.sbtn:hover {
+    background-color :#D2963E;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    text-transform: capitalize;
+}
+.mbtn:hover ,.sbtn{
+    background-color: white;
+    color: #D2963E;
+    border: 1px solid #D2963E;
+    border-radius: 6px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f5f5f5;
+}
+nav ul {
+    margin: 30px;
+}
+nav ul li {
+    padding: 15px;
+    margin-right: 10px;
+}
+nav img {
+    margin: -100px 0;
+}
+.form {
+    width: 80%;
+    background-color: #f5f5f5;
+    margin:100px auto ;
+    font-size: 20px;
+    padding: 80px;
+    border-radius: 8px;
+}
+.form input:not([type="checkbox"]) {
+    width: 100%;
+    height: 40px;
+    outline: none;
+    margin: 10px 0;
+    padding: 0 10px;
+}
+.s select , .s input {
+   height: 40px;
+   border-radius: 6px;
+}
+.s input {
+    outline: none;
+}
+.my-card{
+    overflow: hidden;
+    transition: .5s;
+    padding-bottom: 20px;
+}
+.my-card:hover {
+    transform: scale(1.01);
+    border: 1px solid #D2963E;
+}
+.my-card img {
+    height: 60%;
+    margin-bottom: 60px;
+}
+.my-card .disc {
+    font-size: 20px;
+}
+.cart {
+    position: relative;
+}
+.chosenProducts {
+    position: absolute;
+    top: 110px;
+    right: 0;
+    padding: 10px;
+    z-index: 1000;
+    background-color: white;
+}
+.chosenProducts .product1{
+   background-color: #f5f5f5;
+    border-radius: 8px;
+     padding: 10px;
+     margin: 10px 0;
+}
+.chosenProducts .titel , .chosenProducts .price {
+    width: 40%;
+    font-size: 25px;
+
+}
+.num .plus, .counter, .chosenProducts a {
+    font-size: 25px;
+    padding: 15px;
+}
+ .num .plus ,.fa-heart{
+    cursor: pointer;
+}
+.num .plus {
+    border: 1px solid black;
+}
+.num-cart {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #9CC7D8;
+    color:white;
+    font-size: 20px;
+    text-align: center;
+    left: 30%;
+    top: -10px;
+}
+.cart:hover .num-cart {
+    top: -18px;
+}
+.cartp >div {
+ border: 1px solid #f5f5f5;
+ border-radius: 8px;
+}
+.total-price {
+    text-align: center;
+    font-size: 30px;
+    margin: 40px 0;
+    color: #9CC7D8;
+    font-weight: bold;
+}
+
